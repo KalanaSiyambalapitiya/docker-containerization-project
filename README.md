@@ -1,4 +1,4 @@
-# docker-containerization-project
+# Docker-containerization-project
  This repository contains hands-on exercises and practical implementations covering Docker fundamentals. The project demonstrates containerized application deployment, Docker image creation, Dockerfile development, volume management, Docker networking, and multi-container application setups.
 
 ## Topics Covered
